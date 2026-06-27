@@ -1,0 +1,27 @@
+@font-face{ 
+    font-family: 'Tourmaline Evolution';
+    src: url('../../font/tourmaline/tourmaline-evolution-webfont.woff');
+    src: url('../../font/tourmaline/tourmaline-evolution-webfont.woff2')
+}
+.poppins {
+    font-family: 'Poppins', sans-serif;
+}
+.montserrat{
+    font-family: 'montserrat', sans-serif;
+}
+.roboto {
+    font-family: 'roboto', sans-serif;
+}
+.tourmaline{
+    font-family: 'Tourmaline Evolution', sans-serif;
+}
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+.text-link{
+    opacity: 0.6;
+    transition: opacity 0.2s;
+}
+.text-link:hover{
+    opacity: 1;
+}

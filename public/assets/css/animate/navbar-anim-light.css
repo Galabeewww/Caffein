@@ -1,0 +1,67 @@
+.anim-h3{
+    animation: anim-h3 0.3s ease forwards;
+}
+.anim-bg-smaller{
+    animation: anim-bg-smaller 0.3s ease forwards;
+}
+.anim-h1{
+    animation: anim-h1 0.3s ease forwards;
+}
+.anim-bg-bigger{
+    animation: anim-bg-bigger 0.3s ease forwards;
+}
+
+@media (max-width:1199px){
+    .anim-h3{
+        animation: anim-h3-vw 0.3s ease forwards;
+    }
+    .anim-h1{
+        animation: anim-h1-vw 0.3s ease forwards;
+    }
+}
+
+@keyframes anim-bg-smaller {
+    to{
+        transform: translateY(-0.5rem);
+        padding-bottom: 0;
+    }
+}
+@keyframes anim-h3 {
+    from{
+        font-size: 2.5rem;
+    }
+    to{
+        font-size: 1.75;
+    }
+}
+@keyframes anim-bg-bigger {
+    to{
+        transform: translateY(0.5rem);
+    }
+}
+@keyframes anim-h1 {
+    from{
+        font-size: 1.75rem;
+    }
+    to{
+        font-size: 2.5rem;
+    }
+}
+
+
+@keyframes anim-h1-vw {
+    from{
+        font-size: calc(1.3rem + .6vw);;
+    }
+    to{
+        font-size: calc(1.375rem + 1.5vw);
+    }
+}
+@keyframes anim-h3-vw {
+    from{
+        font-size: calc(1.375rem + 1.5vw);
+    }
+    to{
+        font-size: calc(1.3rem + .6vw);
+    }
+}

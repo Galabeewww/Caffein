@@ -1,0 +1,74 @@
+#journey{
+    height: 4.5rem;
+    animation: fill 3s ease alternate infinite;
+}
+.journey-sub{
+    left: 2rem;
+}
+@media (max-width:900px) {
+    #journey{
+        height: 4rem;
+        max-width: 99vw;
+    }
+    .journey-sub{
+        left: 1rem !important;
+    }
+}
+#journey path:nth-child(1){
+    stroke-dasharray: 168;
+    stroke-dashoffset: 168;
+    animation: line-anim 3s ease alternate infinite;
+}
+#journey path:nth-child(2){
+    stroke-dasharray: 260;
+    stroke-dashoffset: 260;
+    animation: line-anim 3s ease alternate infinite 0.3s;
+}
+#journey path:nth-child(3){
+    stroke-dasharray: 274;
+    stroke-dashoffset: 274;
+    animation: line-anim 3s ease alternate infinite 0.6s;
+}
+#journey path:nth-child(4){
+    stroke-dasharray: 292;
+    stroke-dashoffset: 292;
+    animation: line-anim 3s ease alternate infinite 0.9s;
+}
+#journey path:nth-child(5){
+    stroke-dasharray: 315;
+    stroke-dashoffset: 315;
+    animation: line-anim 3s ease alternate infinite 1.2s;
+}
+#journey path:nth-child(6){
+    stroke-dasharray: 260;
+    stroke-dashoffset: 260;
+    animation: line-anim 3s ease alternate infinite 1.5s;
+}
+#journey path:nth-child(7){
+    stroke-dasharray: 221;
+    stroke-dashoffset: 221;
+    animation: line-anim 3s ease alternate infinite 1.8s;
+}
+
+@keyframes line-anim {
+    50%{
+        stroke-dashoffset: 0;
+    }
+    100%{
+        stroke-dashoffset: 0;
+    }
+}
+@keyframes fill {
+    0%{
+        fill: transparent;
+    }
+    20%{
+        fill: transparent;
+    }
+    50%{
+        fill: black;
+    }
+    100%{
+        fill: black;
+    }
+}

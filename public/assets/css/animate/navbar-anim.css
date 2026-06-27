@@ -1,0 +1,79 @@
+.anim-h3{
+    animation: anim-h3 0.3s ease forwards;
+}
+.anim-bg-white{
+    animation: anim-bg-white 0.3s ease forwards;
+}
+.anim-h1{
+    animation: anim-h1 0.3s ease forwards;
+}
+.anim-bg-transparent{
+    animation: anim-bg-transparent 0.3s ease forwards;
+}
+
+@media (max-width:1199px){
+    .anim-h3{
+        animation: anim-h3-vw 0.3s ease forwards;
+    }
+    .anim-h1{
+        animation: anim-h1-vw 0.3s ease forwards;
+    }
+}
+
+@keyframes anim-bg-white {
+    from{
+        background-color: transparent;
+    }
+    to{
+        transform: translateY(-0.5rem);
+        padding-bottom: 0;
+        background-color: white;
+    }
+}
+@keyframes anim-h3 {
+    from{
+        font-size: 2.5rem;
+    }
+    to{
+        font-size: 1.75;
+        color: black;
+    }
+}
+@keyframes anim-bg-transparent {
+    from{
+        background-color: white;
+    }
+    to{
+        transform: translateY(0.5rem);
+        background-color: transparent;
+    }
+}
+@keyframes anim-h1 {
+    from{
+        font-size: 1.75rem;
+    }
+    to{
+        font-size: 2.5rem;
+        color: white;
+    }
+}
+
+
+@keyframes anim-h1-vw {
+    from{
+        font-size: calc(1.3rem + .6vw);;
+    }
+    to{
+        font-size: calc(1.375rem + 1.5vw);
+        color: white;
+    }
+}
+@keyframes anim-h3-vw {
+    from{
+        font-size: calc(1.375rem + 1.5vw);
+    }
+    to{
+        font-size: calc(1.3rem + .6vw);
+        color: black;
+    }
+}
